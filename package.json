@@ -1,0 +1,44 @@
+{
+  "name": "@casperlab/mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server for the CasperLab API",
+  "type": "module",
+  "bin": {
+    "casperlab-mcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "dist",
+    "README.ru.md",
+    "examples",
+    "OPERATIONS.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/server.test.mjs",
+    "test:live": "npm run build && node test/live.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@casperlab/sdk": "file:vendor/casperlab-sdk-1.0.0.tgz",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "6.0.3"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Apelsin2020/casperlab-mcp.git"
+  },
+  "bundleDependencies": [
+    "@casperlab/sdk"
+  ]
+}

@@ -1,0 +1,4 @@
+[mcp_servers.casperlab]
+command = "node"
+args = ["C:/absolute/path/to/casperlab-mcp/dist/index.js"]
+env_vars = ["CASPERLAB_API_TOKEN"]

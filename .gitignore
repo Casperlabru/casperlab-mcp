@@ -1,0 +1,11 @@
+node_modules/
+dist/
+/*.tgz
+/*.zip
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.DS_Store
